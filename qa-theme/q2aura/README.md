@@ -11,7 +11,7 @@ A calm, modern, mobile friendly theme for [Question2Answer](https://www.question
 - A bottom menu bar on phones
 - Supports right-to-left languages
 
-## What is in the zip
+## What is included
 
 | Folder | Needed? | What it is |
 |---|---|---|
@@ -29,7 +29,14 @@ Without the plugin, the theme uses its standard look: Indigo, IBM Plex Sans and 
 ## Install
 
 1. Back up your site.
-2. Unzip the file in your main Question2Answer folder, the one that contains `qa-theme` and `qa-plugin`.
+2. Copy these two folders into your Question2Answer site:
+
+   | Copy this folder | Into your site's |
+   |---|---|
+   | `qa-theme/q2aura` | `qa-theme` folder |
+   | `qa-plugin/q2aura-settings` (optional) | `qa-plugin` folder |
+
+   Copy only these two. Don't replace your site's whole `qa-theme` or `qa-plugin` folder, because your other themes and plugins are in there.
 3. Turn the theme on:
    - **With the plugin:** go to **Admin > Plugins**, open the options for "Q2Aura settings" and click **Use Q2Aura on computers and phones**.
    - **Without the plugin:** go to **Admin > General** and choose Q2Aura for both **Site theme** and **Theme for mobiles**.
@@ -67,7 +74,7 @@ The theme has a few words of its own. Copy `lang/q2aura-lang-default.php` to `la
 
 ## Update
 
-Unzip the new version over the old one. Your settings are kept in the database. Keep a copy of any files you changed yourself.
+Copy the same two folders over the old ones. Your settings are kept in the database. Keep a copy of any files you changed yourself.
 
 ## Remove
 
