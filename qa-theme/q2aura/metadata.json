@@ -1,0 +1,11 @@
+{
+	"name": "Q2Aura",
+	"description": "A calm, modern, mobile friendly theme. Every question is joined to its best answer. Works in light and dark, in ten accent colours, with an icon for each category.",
+	"version": "1.0.0",
+	"date": "2026-12-21",
+	"author": "ProThoughts",
+	"author_uri": "https://github.com/prothoughts",
+	"license": "GPLv2",
+	"min_q2a": "1.8",
+	"min_php": "7.0"
+}

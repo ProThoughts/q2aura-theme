@@ -1,0 +1,11 @@
+{
+	"name": "Q2Aura settings",
+	"description": "Colours, light and dark mode, category icons and home page options for the Q2Aura theme",
+	"version": "1.0.0",
+	"date": "2026-12-21",
+	"author": "ProThoughts",
+	"author_uri": "https://github.com/prothoughts",
+	"license": "GPLv2",
+	"min_q2a": "1.8",
+	"min_php": "7.0"
+}
